@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <radialGradient id="cookie" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#f9d5a0"/>
+      <stop offset="100%" stop-color="#d99c5a"/>
+    </radialGradient>
+  </defs>
+  <circle cx="160" cy="160" r="140" fill="url(#cookie)"/>
+  <circle cx="120" cy="120" r="18" fill="#a25b30"/>
+  <circle cx="190" cy="140" r="16" fill="#a25b30"/>
+  <circle cx="170" cy="200" r="14" fill="#a25b30"/>
+  <circle cx="100" cy="190" r="12" fill="#a25b30"/>
+  <circle cx="220" cy="190" r="10" fill="#a25b30"/>
+</svg>

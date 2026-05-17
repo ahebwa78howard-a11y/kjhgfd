@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f6c57d"/>
+      <stop offset="100%" stop-color="#d98c42"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="#fff3e3" stroke="#d18c40" stroke-width="6"/>
+  <path d="M44 70c2-10 10-14 16-14s14 4 16 14" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M46 48c8-10 22-10 30 0" fill="none" stroke="#d18c40" stroke-width="8" stroke-linecap="round"/>
+  <text x="60" y="98" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#6b4b30">H&E</text>
+</svg>

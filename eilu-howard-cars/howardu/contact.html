@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Howard & Eilu Bakery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="page-wrap nav-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Howard & Eilu Bakery logo" />
+        <span class="brand-title">Howard & Eilu Bakery</span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="section-title"><span>Contact us</span></span>
+        <h1>Get in touch for orders, catering, and bakery questions.</h1>
+        <p>We bake every day and are happy to answer menu requests, custom cake details, or pickup times.</p>
+      </div>
+      <div class="hero-visual">
+        <img src="images/oven.svg" alt="Bakery oven illustration" />
+      </div>
+    </section>
+
+    <section class="section contact-grid">
+      <div class="contact-card">
+        <h3>Visit the bakery</h3>
+        <p>123 Family Lane, Corner of Warm Street and Sweet Avenue</p>
+        <p><strong>Open daily:</strong></p>
+        <ul class="card-list">
+          <li><span>Monday - Friday</span><strong>7:00 AM - 6:00 PM</strong></li>
+          <li><span>Saturday</span><strong>8:00 AM - 5:00 PM</strong></li>
+          <li><span>Sunday</span><strong>8:30 AM - 4:00 PM</strong></li>
+        </ul>
+        <p><strong>Email:</strong> hello@howardeilubakery.com</p>
+        <p><strong>Phone:</strong> (555) 328-6249</p>
+      </div>
+      <div class="form-card">
+        <h3>Send a message</h3>
+        <form id="contact-form">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Your name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="Your email" required>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Tell us about your order or question" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="button-primary" type="submit">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer page-wrap">
+    <p>Thanks for reaching out to Howard & Eilu Bakery. We look forward to baking for you.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

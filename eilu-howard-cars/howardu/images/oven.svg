@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 320">
+  <defs>
+    <linearGradient id="ovenBody" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f5e3d5"/>
+      <stop offset="100%" stop-color="#d79a68"/>
+    </linearGradient>
+  </defs>
+  <rect x="30" y="70" width="280" height="220" rx="32" fill="url(#ovenBody)"/>
+  <rect x="60" y="104" width="220" height="150" rx="22" fill="#fff7ef"/>
+  <path d="M70 130h200" stroke="#d99965" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="118" cy="90" r="10" fill="#e27d53"/>
+  <circle cx="170" cy="90" r="10" fill="#f4c679"/>
+  <circle cx="220" cy="90" r="10" fill="#d2744e"/>
+  <rect x="88" y="230" width="60" height="14" rx="7" fill="#d99a68"/>
+  <rect x="190" y="230" width="60" height="14" rx="7" fill="#d99a68"/>
+</svg>
